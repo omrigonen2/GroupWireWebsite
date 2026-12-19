@@ -43,7 +43,7 @@ const schemas = [organizationSchema, ...schema];
     <meta name="twitter:image" content="https://groupwire.cloud/og-image.svg" />
     <title>{pageTitle}</title>
     <script is:inline type="application/ld+json" set:html={JSON.stringify(schemas)} />
-    <script is:inline id="website-fallback" type="application/json" set:html={JSON.stringify(website)} />
+    <script is:inline id="website-fallback" type="application/json" set:html={JSON.stringify({ ...website, legal: {} }).replace(/</g, '\\u003c')} />
     <script src="/site.js" defer is:inline></script>
   </head>
   <body>

@@ -6,7 +6,7 @@ static site. The application and authentication experience remain at
 
 ## Development
 
-Requirements: Node.js 20 or newer and npm.
+Requires Node.js 22.12 or newer and npm. CI uses Node 22.
 
 ```bash
 npm install
@@ -27,8 +27,8 @@ and release pages.
 
 ## Public website data
 
-- `data/website.json` is the build-time fallback for public feature highlights, plans, app URL,
-  and terms/privacy availability.
+- `data/website.json` contains the product version, reviewed public features, plan defaults, app URL,
+  and rendered terms and privacy documents for use when the API is unavailable.
 - Browsers request `https://bo.groupwire.cloud/meta/website` after load and hydrate supported
   sections with current public data.
 - Contact and demo forms send JSON to
@@ -42,6 +42,9 @@ and release pages.
 `WAGroupManager/.github/workflows/sync-release-website.yml`. Do not edit it manually. The
 marketing site imports this file during the Astro build and renders English release history at
 `/releases`.
+
+The application workflow checks both JSON files together and only pushes changes. The website
+workflow tests, type-checks and builds each main update and pull request.
 
 The application workflow needs a fine-grained token with Contents read/write access saved as
 `WEBSITE_REPO_TOKEN`. Set `WEBSITE_REPOSITORY` when the destination differs from the workflow

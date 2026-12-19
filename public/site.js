@@ -131,7 +131,9 @@
     var plans = data.plans.filter(function (plan) { return plan.slug !== 'legacy'; }).map(normalizePlan);
     root.querySelectorAll('[data-plan]').forEach(function (card) {
       var plan = plans.find(function (candidate) { return candidate.slug === card.dataset.plan; });
+      card.hidden = !plan;
       if (!plan) return;
+      card.dataset.trialDays = String(plan.trialDays || 0);
       if (plan.name) card.querySelector('[data-plan-name]').textContent = plan.name;
       if (plan.description) card.querySelector('[data-plan-description]').textContent = plan.description;
       var price = card.querySelector('[data-plan-price]');
@@ -158,7 +160,9 @@
       if (!Number.isFinite(cents)) return;
       price.textContent = formatCurrency(period === 'annual' ? cents / 12 : cents, price.dataset.currency);
       var note = price.closest('.price-card').querySelector('[data-billing-note]');
-      note.textContent = period === 'annual' ? 'Per month · billed annually' : 'Billed monthly';
+      var trial = Number(price.closest('.price-card').dataset.trialDays);
+      note.textContent = (trial > 0 ? trial + '-day free trial · ' : '') +
+        (period === 'annual' ? 'Per month · billed annually' : 'Billed monthly');
     });
   }
 

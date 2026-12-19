@@ -1,8 +1,46 @@
 {
   "schemaVersion": 1,
   "product": "GroupWire",
-  "currentVersion": "0.5.0",
+  "currentVersion": "0.7.0",
   "releases": [
+    {
+      "version": "0.7.0",
+      "date": "2026-12-19",
+      "changes": {
+        "en": [
+          "Set up multi-step reviews for a workspace or a specific channel. Choose who can approve each step and whether one or all reviewers must agree.",
+          "Use your personal inbox to review posts, see past decisions and request changes. Edits to the message or watermark send the post back for review."
+        ],
+        "he": [
+          "אפשר להגדיר תהליך אישור בכמה שלבים לכל סביבת העבודה או לערוץ מסוים, לבחור מאשרים ולקבוע אם נדרש אישור אחד או אישור של כולם.",
+          "בתיבה האישית אפשר לבדוק פוסטים, לעיין בהחלטות ולבקש תיקונים. אחרי שינוי של ההודעה או סימן המים נדרש אישור מחדש."
+        ]
+      }
+    },
+    {
+      "version": "0.6.1",
+      "date": "2026-07-11",
+      "changes": {
+        "en": [
+          "Fixed FastSpring plan upgrade checkout when the store uses session-based checkout instead of a Web Checkout path."
+        ],
+        "he": [
+          "תוקן תהליך שדרוג תוכנית ב-FastSpring כאשר החנות משתמשת בקופה מבוססת session במקום נתיב Web Checkout."
+        ]
+      }
+    },
+    {
+      "version": "0.6.0",
+      "date": "2026-07-11",
+      "changes": {
+        "en": [
+          "Added FastSpring checkout and self-service billing management for workspace plan upgrades."
+        ],
+        "he": [
+          "נוספה תמיכה ב-FastSpring לרכישת מנוי ולניהול חיובים בעת שדרוג תוכנית ה-workspace."
+        ]
+      }
+    },
     {
       "version": "0.5.0",
       "date": "2026-07-11",

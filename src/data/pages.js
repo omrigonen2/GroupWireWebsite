@@ -73,7 +73,7 @@ export const pages = [
     sections: [
       { title: 'One channel, one clear setup', body: 'Channels keep each publishing stream isolated with its own WhatsApp connection, timezone, logo, agents, templates, and destinations.' },
       { title: 'The right scope for every role', items: ['Tenant managers control the workspace and all channels.', 'Channel managers operate assigned channels and assets.', 'Content editors create and edit content in assigned channels.'] },
-      { title: 'Operations stay visible', body: 'History, analytics, status filters, connection health, scheduling, notifications, and manager review queues keep daily publishing work understandable.' },
+      { title: 'Operations stay visible', body: 'History, analytics, status filters, connection health, scheduling, notifications, and personal review inboxes keep daily publishing work understandable.' },
     ],
     cta: 'Create your workspace',
     ctaHref: 'https://bo.groupwire.cloud/signup',
@@ -126,6 +126,7 @@ export const pages = [
   feature('team-workspaces', 'Keep every workspace, channel, and user in the right scope', 'Each customer organization is an isolated workspace. Users can belong to multiple workspaces and switch between them.', [
     { title: 'Roles that match the work', items: ['Tenant managers control workspace operations', 'Channel managers operate assigned channels', 'Content editors create and edit assigned content'] },
     { title: 'Invitations and assignments', body: 'Managers invite users by email, assign roles, and select the channels each teammate can access.' },
+    { title: 'Multi-step review', body: 'Choose reviewers by role or by name. Set a default workflow for the workspace or give a channel its own steps. Reviewers see assigned posts and past decisions in their personal inbox.' },
     { title: 'Workspace preferences', body: 'Configure the workspace name, timezone, language defaults, allowed notification channels, and an optional OpenAI API key override.' },
   ]),
   feature('mobile-pwa', 'Manage WhatsApp publishing from mobile or desktop', 'Install GroupWire as a PWA so publishing teams can keep up with content, notifications, connection status, and scheduled work wherever they are.', [

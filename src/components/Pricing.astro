@@ -29,7 +29,7 @@ const featuresBySlug: Record<string, string[]> = Object.fromEntries(planFeatures
           {plan.slug === 'business' ? 'Start Business' : `Start with ${plan.name}`}
         </a>
         <ul class="check-list">
-          {featuresBySlug[plan.slug].map((item) => <li>{item}</li>)}
+          {(featuresBySlug[plan.slug] || []).map((item) => <li>{item}</li>)}
         </ul>
         <div class="quota-row">
           <span><b data-quota="users">{plan.quotas.users}</b> users</span>

@@ -11,7 +11,7 @@
     "test": "node scripts/check.js"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12.0"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",

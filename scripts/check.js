@@ -19,8 +19,16 @@ function assert(condition, message) {
 assert(releaseData.schemaVersion === 1, 'release schema is supported');
 assert(Array.isArray(releaseData.releases) && releaseData.releases.length > 0, 'release history is not empty');
 assert(releaseData.releases[0].version === releaseData.currentVersion, 'latest release matches current version');
+assert(websiteData.productVersion === releaseData.currentVersion, 'the public manifest and release history have the same product version');
+assert(routeSource.includes('Multi-step review'), 'team workflows explain multi-step review');
+for (const key of ['terms', 'privacy']) {
+  const document = websiteData.legal[key];
+  assert(document.version && document.html.includes('<h1>') && !document.html.includes('<script'), key + ' has a static document');
+}
+assert(catchAllSource.includes('website.legal[legalKey].html'), 'legal pages render document HTML');
 const versions = new Set();
 releaseData.releases.forEach((release) => {
+  assert(Array.isArray(release.changes.he) && release.changes.he.length > 0, `release ${release.version} preserves Hebrew notes`);
   assert(!versions.has(release.version), `release ${release.version} is unique`);
   versions.add(release.version);
   assert(/^\d+\.\d+\.\d+$/.test(release.version), `release ${release.version} uses SemVer`);

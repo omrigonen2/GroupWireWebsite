@@ -205,7 +205,7 @@ const legalKey = legal?.[2] ?? null;
       <section class="inner-hero legal-hero"><div class="inner-glow" aria-hidden="true"></div><div class="container narrow" data-reveal><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/legal/terms">Legal</a></nav><p class="eyebrow"><span></span> Legal</p><h1>{legal[1]}</h1><p class="hero-lead">{legal[2] ? 'The current document is loaded from GroupWire’s public legal source.' : 'This document is reserved for a policy reviewed and approved by qualified counsel.'}</p></div></section>
       <section class="section legal-section"><div class="container narrow">
         {legalKey ? (
-          <article class="legal-document prose" data-legal-document={legalKey} aria-busy="true" set:html={website.legal[legalKey]}></article>
+          <article class="legal-document prose" data-legal-document={legalKey} set:html={website.legal[legalKey].html}></article>
         ) : (
           <article class="legal-placeholder">
             <span class="review-badge">Legal review required</span>
