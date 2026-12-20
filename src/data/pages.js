@@ -112,7 +112,7 @@ export const pages = [
     { title: 'Preview before publishing', items: ['Final text and placeholders', 'Selected destinations', 'Images or videos', 'Channel branding'] },
     { title: 'Publish, schedule, retry', body: 'Publish immediately, schedule for a future time, cancel pending scheduled work, and retry failed or partially failed sends.' },
   ]),
-  feature('scheduling', 'Schedule WhatsApp content around your channel timezone', 'Prepare content ahead of time, schedule it for a future publish time, and manage upcoming work from a calendar built for publishing teams.', [
+  feature('scheduling', 'Schedule WhatsApp content around your channel timezone', 'Plan one post or a series of up to 24 daily, weekly, or monthly posts. Check each date in the calendar and cancel individual occurrences.', [
     { title: 'Schedule posts', body: 'Set future publish times using the timezone configured for each channel.' },
     { title: 'Change course safely', body: 'Cancel pending scheduled content when plans change, without losing visibility into the item.' },
     { title: 'See the next six weeks', body: 'Tenant managers can use the calendar to review scheduled and in-progress content across the workspace.' },
@@ -184,8 +184,8 @@ export const pages = [
     title: 'Connect GroupWire to your business systems',
     description: 'Business workspaces can use API keys and outbound webhooks to connect publishing activity with external systems.',
     sections: [
-      { title: 'REST API', body: 'Authenticate requests with the X-GroupWire-Api-Key header. The current public surface includes GET /api/v1/workspace for workspace metadata and subscription summary.' },
-      { title: 'Webhook events', items: ['content.published', 'content.failed', 'content.scheduled', 'subscription.updated'] },
+      { title: 'REST API', body: 'Authenticate requests with the X-GroupWire-Api-Key header. Read workspace details with GET /api/v1/workspace. A channel key can create a draft with POST /api/v1/drafts and an Idempotency-Key, then check its status with GET /api/v1/drafts/:id.' },
+      { title: 'Webhook events', items: ['content.published', 'content.failed', 'content.scheduled', 'content.submitted_for_approval', 'content.approval_step_completed', 'content.approved', 'content.rejected', 'subscription.updated'] },
       { title: 'Operational use cases', items: ['Notify internal tools after publishing', 'Trigger support workflows on failures', 'Sync scheduled events with reporting', 'Track subscription changes'] },
     ],
     cta: 'Open API docs',

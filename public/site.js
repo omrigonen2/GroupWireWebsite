@@ -128,11 +128,35 @@
   function updatePricing(data) {
     var root = document.querySelector('[data-pricing-root]');
     if (!root) return;
-    var plans = data.plans.filter(function (plan) { return plan.slug !== 'legacy'; }).map(normalizePlan);
-    root.querySelectorAll('[data-plan]').forEach(function (card) {
-      var plan = plans.find(function (candidate) { return candidate.slug === card.dataset.plan; });
-      card.hidden = !plan;
-      if (!plan) return;
+    var grid = root.querySelector('[data-pricing-grid]');
+    var template = grid.querySelector('[data-plan]');
+    if (!template) return;
+    var plans = data.plans.filter(function (plan) {
+      return plan && plan.slug && plan.slug !== 'legacy';
+    }).map(normalizePlan);
+    if (plans.some(function (plan) { return !plan.name || !plan.monthlyPrice || !plan.annualPrice; })) return;
+    var fragment = document.createDocumentFragment();
+    plans.forEach(function (plan) {
+      var prior = Array.from(grid.children).find(function (el) { return el.dataset.plan === plan.slug; });
+      var card = (prior || template).cloneNode(true);
+      card.dataset.plan = plan.slug;
+      card.classList.toggle('featured', plan.slug === 'pro');
+      var popular = card.querySelector('.popular-label');
+      if (popular && plan.slug !== 'pro') popular.remove();
+      var button = card.querySelector('a.button');
+      button.classList.toggle('button-dark', plan.slug !== 'pro');
+      button.textContent = 'Start with ' + plan.name;
+      var list = card.querySelector('.check-list');
+      if (Array.isArray(plan.source.benefits) || !prior) {
+        list.replaceChildren();
+        (plan.source.benefits || []).forEach(function (benefit) {
+          var li = document.createElement('li');
+          li.textContent = benefit;
+          list.appendChild(li);
+        });
+      }
+      card.querySelector('[data-plan-description]').textContent = plan.description || '';
+      fragment.appendChild(card);
       card.dataset.trialDays = String(plan.trialDays || 0);
       if (plan.name) card.querySelector('[data-plan-name]').textContent = plan.name;
       if (plan.description) card.querySelector('[data-plan-description]').textContent = plan.description;
@@ -142,9 +166,10 @@
       price.dataset.currency = (plan.monthlyPrice && plan.monthlyPrice.currency) || 'USD';
       card.querySelectorAll('[data-quota]').forEach(function (quota) {
         var value = getQuota(plan.source, quota.dataset.quota);
-        if (Number.isFinite(Number(value))) quota.textContent = Number(value) >= 9999 ? 'Unlimited' : String(value);
+        quota.textContent = Number.isFinite(Number(value)) ? (Number(value) >= 9999 ? 'Unlimited' : String(value)) : '—';
       });
     });
+    grid.replaceChildren(fragment);
     applyBilling(root.dataset.period || 'monthly');
   }
 

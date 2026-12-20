@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "productVersion": "0.7.0",
-  "generatedAt": "2026-12-19T00:00:00.000Z",
+  "productVersion": "1.0.0",
+  "generatedAt": "2026-12-20T00:00:00.000Z",
   "appUrl": "https://bo.groupwire.cloud",
   "features": [
     {
@@ -14,19 +14,19 @@
       "slug": "ai-content-assistance",
       "href": "/features/ai-content",
       "title": "Create polished posts with AI",
-      "description": "Use reusable AI agents to draft, refine, translate, and adapt content for each audience."
+      "description": "Turn a campaign brief into several drafts with an AI agent and the channel’s preferred writing style."
     },
     {
       "slug": "scheduling",
       "href": "/features/scheduling",
       "title": "Plan and schedule ahead",
-      "description": "Prepare a publishing calendar and automatically deliver reviewed content at the right time."
+      "description": "Review a calendar of daily, weekly, or monthly posts and track each delivery."
     },
     {
       "slug": "media-publishing",
       "href": "/features/whatsapp-publishing",
       "title": "Publish rich media",
-      "description": "Send ordered image and video albums, with optional branded watermarks."
+      "description": "Reuse channel media and send ordered image and video albums with optional branded watermarks."
     },
     {
       "slug": "templates",
@@ -68,6 +68,11 @@
   "plans": [
     {
       "slug": "starter",
+      "benefits": [
+        "Campaigns and recurring posts",
+        "Channel media library",
+        "AI-assisted drafts"
+      ],
       "name": "Basic",
       "description": "For solo operators and small communities.",
       "monthlyPrice": {
@@ -119,6 +124,15 @@
     },
     {
       "slug": "pro",
+      "benefits": [
+        "Campaigns and recurring posts",
+        "Channel media library",
+        "AI-assisted drafts",
+        "AI agent builder",
+        "WordPress integration",
+        "Facebook Page integration",
+        "Video watermarking"
+      ],
       "name": "Pro",
       "description": "For small teams with daily publishing needs.",
       "monthlyPrice": {
@@ -170,6 +184,19 @@
     },
     {
       "slug": "business",
+      "benefits": [
+        "Campaigns and recurring posts",
+        "Channel media library",
+        "AI-assisted drafts",
+        "AI agent builder",
+        "WordPress integration",
+        "Facebook Page integration",
+        "Video watermarking",
+        "Advanced analytics",
+        "Draft API",
+        "Webhooks",
+        "CSV reports"
+      ],
       "name": "Business",
       "description": "For agencies and multi-brand teams.",
       "monthlyPrice": {

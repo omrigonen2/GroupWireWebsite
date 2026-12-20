@@ -1,20 +1,14 @@
 ---
 import website from '../../data/website.json';
-const planFeatures: [string, string[]][] = [
-  ['starter', ['WhatsApp publishing workflow', 'AI-assisted content', 'Templates and saved destinations', 'Scheduling', 'Core analytics', 'Installable PWA']],
-  ['pro', ['Everything in Basic', 'AI agent builder', 'WordPress integration', 'Facebook Page integration', 'Video watermarking', 'Expanded team capacity']],
-  ['business', ['Everything in Pro', 'Advanced analytics', 'API keys and webhooks', 'Audit history', 'CSV and JSON exports', 'Required workspace 2FA']],
-];
-const featuresBySlug: Record<string, string[]> = Object.fromEntries(planFeatures);
 ---
 <section class="pricing-shell" data-pricing-root>
   <div class="billing-toggle" aria-label="Billing frequency">
     <button type="button" data-billing="monthly" aria-pressed="true">Monthly</button>
-    <button type="button" data-billing="annual" aria-pressed="false">Annual <span>Save 16%</span></button>
+    <button type="button" data-billing="annual" aria-pressed="false">Annual</button>
   </div>
   <div class="pricing-grid" data-pricing-grid>
     {website.plans.map((plan) => (
-      <article class:list={['price-card', plan.slug === 'pro' && 'featured']} data-plan={plan.slug}>
+      <article class:list={['price-card', plan.slug === 'pro' && 'featured']} data-plan={plan.slug} data-trial-days={plan.trialDays}>
         {plan.slug === 'pro' && <div class="popular-label">Most popular</div>}
         <div class="plan-heading">
           <span class="plan-icon" aria-hidden="true">{plan.slug === 'starter' ? '◇' : plan.slug === 'pro' ? '✦' : '◆'}</span>
@@ -29,7 +23,7 @@ const featuresBySlug: Record<string, string[]> = Object.fromEntries(planFeatures
           {plan.slug === 'business' ? 'Start Business' : `Start with ${plan.name}`}
         </a>
         <ul class="check-list">
-          {(featuresBySlug[plan.slug] || []).map((item) => <li>{item}</li>)}
+          {plan.benefits.map((item) => <li>{item}</li>)}
         </ul>
         <div class="quota-row">
           <span><b data-quota="users">{plan.quotas.users}</b> users</span>

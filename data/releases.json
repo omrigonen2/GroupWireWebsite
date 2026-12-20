@@ -1,8 +1,26 @@
 {
   "schemaVersion": 1,
   "product": "GroupWire",
-  "currentVersion": "0.7.0",
+  "currentVersion": "1.0.0",
   "releases": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "changes": {
+        "en": [
+          "Organize posts into channel campaigns, draft several variations with an AI agent and reuse media from the channel library.",
+          "Plan daily, weekly and monthly posts. Review dates, recipients and message changes before scheduling.",
+          "Track delivery outcomes across platforms, inspect uncertain deliveries and retry failures.",
+          "Create drafts from connected applications and follow their review and delivery status."
+        ],
+        "he": [
+          "אפשר לארגן פוסטים בקמפיינים, להכין כמה טיוטות בעזרת סוכן AI ולעשות שימוש חוזר במדיה של הערוץ.",
+          "אפשר לתכנן פרסומים יומיים, שבועיים וחודשיים ולבדוק את המועדים, היעדים והשינויים בנוסח לפני התזמון.",
+          "מרכז השליחות מציג את התוצאות בפלטפורמות השונות ומאפשר לבדוק שליחות לא ודאיות ולנסות שוב במקרה של כשל.",
+          "ניתן ליצור טיוטות ממערכות מחוברות ולעקוב אחר מצב האישור והפרסום שלהן."
+        ]
+      }
+    },
     {
       "version": "0.7.0",
       "date": "2026-12-19",
