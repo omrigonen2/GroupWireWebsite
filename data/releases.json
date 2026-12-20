@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
   "product": "GroupWire",
-  "currentVersion": "1.1.1",
+  "currentVersion": "1.2.0",
   "releases": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-20",
+      "changes": {
+        "en": [
+          "Workspace managers can choose a default WhatsApp proxy provider from those available to their workspace. The change takes effect the next time each channel connects and preserves manual channel assignments."
+        ],
+        "he": [
+          "מנהלי סביבת עבודה יכולים לבחור ספק פרוקסי כברירת מחדל ל־WhatsApp מתוך הספקים הזמינים לסביבה. השינוי יחול בחיבור הבא של כל ערוץ וישמור על שיוכים ידניים."
+        ]
+      }
+    },
     {
       "version": "1.1.1",
       "date": "2026-12-20",
