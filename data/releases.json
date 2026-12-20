@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
   "product": "GroupWire",
-  "currentVersion": "1.2.0",
+  "currentVersion": "1.3.0",
   "releases": [
+    {
+      "version": "1.3.0",
+      "date": "2026-12-20",
+      "changes": {
+        "en": [
+          "Workspace managers can add, test, update and remove private HTTPS proxies for WhatsApp directly in workspace settings."
+        ],
+        "he": [
+          "מנהלי סביבת עבודה יכולים להוסיף, לבדוק, לעדכן ולהסיר שרתי פרוקסי פרטיים מסוג HTTPS עבור WhatsApp ישירות בהגדרות הסביבה."
+        ]
+      }
+    },
     {
       "version": "1.2.0",
       "date": "2026-12-20",
