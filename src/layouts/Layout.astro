@@ -3,6 +3,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import website from '../../data/website.json';
 import '../styles/global.css';
+import '../styles/studio.css';
 
 const {
   title,
@@ -28,6 +29,7 @@ const schemas = [organizationSchema, ...schema];
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    <link rel="icon" href="/groupwire-icon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#123c35" />
     <meta name="color-scheme" content="light" />
     <link rel="canonical" href={canonical} />

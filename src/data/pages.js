@@ -107,13 +107,13 @@ export const pages = [
     { title: 'Guided setup when included', body: 'Eligible plans include an AI-assisted agent builder that helps channel managers standardize agent setup without hiding the final instructions.' },
   ]),
   feature('whatsapp-publishing', 'Publish to WhatsApp groups and channels with a real workflow', 'Move beyond manual copy-paste publishing. Save destinations, organize lists, preview content, publish now, schedule for later, retry failures, and keep a clear record.', [
-    { title: 'A connection per channel', body: 'Each channel links a WhatsApp Web session through a QR code. Teams can monitor connection health and reconnect when needed.' },
-    { title: 'Saved destinations and lists', items: ['Save WhatsApp groups and channels', 'Create reusable named audience lists', 'Choose destinations without rebuilding recipients'] },
+    { title: 'A connection per channel', body: 'Each channel links a WhatsApp Web session through a QR code. Check recent connection events and the next retry time. Pause without unlinking the device. If another session takes over, check linked devices before resuming.' },
+    { title: 'Saved destinations and lists', items: ['Import only the groups you select', 'Record permission and stop future sends when permission changes', 'Create reusable named audience lists', 'Choose destinations without rebuilding recipients'] },
     { title: 'Preview before publishing', items: ['Final text and placeholders', 'Selected destinations', 'Images or videos', 'Channel branding'] },
-    { title: 'Publish, schedule, retry', body: 'Publish immediately, schedule for a future time, cancel pending scheduled work, and retry failed or partially failed sends.' },
+    { title: 'Publish, schedule, retry', body: 'Review the sending account, content and destinations together. If the account changes, review the post again. Check uncertain sends in WhatsApp before retrying.' },
   ]),
   feature('scheduling', 'Schedule WhatsApp content around your channel timezone', 'Plan one post or a series of up to 24 daily, weekly, or monthly posts. Check each date in the calendar and cancel individual occurrences.', [
-    { title: 'Schedule posts', body: 'Set future publish times using the timezone configured for each channel.' },
+    { title: 'Schedule posts', body: 'Choose a time in the channel time zone. Set a delay limit of 1, 15 or 60 minutes. A post outside that window requires manual review.' },
     { title: 'Change course safely', body: 'Cancel pending scheduled content when plans change, without losing visibility into the item.' },
     { title: 'See the next six weeks', body: 'Tenant managers can use the calendar to review scheduled and in-progress content across the workspace.' },
     { title: 'Keep the record', body: 'After publishing, content remains in history with status and filters.' },
@@ -121,7 +121,7 @@ export const pages = [
   feature('analytics', 'Know what was published, what failed, and what comes next', 'See publishing activity, content history, channel health, and performance trends across WhatsApp, WordPress, and Facebook.', [
     { title: 'Operational analytics', items: ['Created, scheduled, published, and failed content', 'Success rate and trend over time', 'Per-channel and multichannel totals', 'Connection health, publish duration, and retry counts'] },
     { title: 'Business analytics', items: ['Destination failure breakdown', 'User, template, and agent leaderboards', 'Weekday and hour activity heatmaps', 'CSV analytics and workspace JSON exports'] },
-    { title: 'History in context', body: 'Past content stays filterable by status. Visibility follows each user’s channel access.' },
+    { title: 'History in context', body: 'Review submitted album parts, server acknowledgments and available delivery reports. These reports do not confirm receipt by every group member.' },
   ]),
   feature('team-workspaces', 'Keep every workspace, channel, and user in the right scope', 'Each customer organization is an isolated workspace. Users can belong to multiple workspaces and switch between them.', [
     { title: 'Roles that match the work', items: ['Tenant managers control workspace operations', 'Channel managers operate assigned channels', 'Content editors create and edit assigned content'] },

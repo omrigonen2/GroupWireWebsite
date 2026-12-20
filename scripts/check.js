@@ -90,3 +90,8 @@ assert(leadFormSource.includes('name="channelCount"'), 'lead forms use a numeric
 assert(leadFormSource.includes('name="consent"') && leadFormSource.includes('required'), 'lead forms require consent');
 assert(renderConfig.includes("connect-src 'self' https://bo.groupwire.cloud"), 'Render CSP allows the GroupWire API');
 assert(renderConfig.includes('staticPublishPath: ./dist'), 'Render publishes Astro dist output');
+
+assert(clientScript.includes('data.productVersion !== fallback.productVersion'), 'old API data cannot replace current feature copy');
+assert(catchAllSource.includes('Pending review') && catchAllSource.includes('href="/legal/terms"'), 'pending legal pages point to the published terms');
+assert(read('src','components','Pricing.astro').includes('WhatsApp Web'), 'pricing explains the connection before signup');
+assert(read('src','components','Walkthrough.astro').includes('data-advance') && clientScript.includes('data-pane'), 'walkthrough controls have a client implementation');

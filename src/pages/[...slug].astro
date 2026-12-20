@@ -208,7 +208,9 @@ const legalKey = legal?.[2] ?? null;
           <article class="legal-document prose" data-legal-document={legalKey} set:html={website.legal[legalKey].html}></article>
         ) : (
           <article class="legal-placeholder">
-            <span class="review-badge">Legal review required</span>
+            <span class="review-badge">Pending review · No separate policy in force here</span>
+            <p>Read the published <a href="/legal/terms">Terms of Service</a> and <a href="/legal/privacy">Privacy Policy</a>. <a href="/contact">Contact us</a> before sharing data if your organization needs an additional agreement.</p>
+            {legal[0]==='legal/acceptable-use' && <p>Before publishing, confirm permission for each group. Stop sending if permission is withdrawn. Review any account restriction in WhatsApp.</p>}
             <h2>This policy is not yet published.</h2>
             <p>GroupWire will publish this document after its content has been reviewed and approved by qualified counsel. This placeholder is not legal advice and does not create contractual terms.</p>
             <a class="button button-dark" href="/contact">Contact GroupWire</a>

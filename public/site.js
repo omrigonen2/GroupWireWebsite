@@ -253,6 +253,13 @@
     })
     .then(function (data) {
       if (!validWebsite(data)) throw new Error('Website metadata is invalid');
+      // Keep release-specific copy paired with the build during a rolling deployment.
+      if (fallback && data.productVersion !== fallback.productVersion) {
+        updatePricing(data);
+        updateLegal(data);
+        document.documentElement.dataset.websiteSource = 'mixed-release';
+        return;
+      }
       applyWebsite(data);
     })
     .catch(function () {
@@ -312,3 +319,17 @@
     });
   });
 })();
+
+
+  document.querySelectorAll('[data-tour]').forEach(root=>{
+    const buttons=Array.from(root.querySelectorAll('[data-step]'));
+    const panels=root.querySelectorAll('[data-pane]');
+    let current=2;
+    function show(i) {
+      current=i;
+      buttons.forEach((el,n)=>el.setAttribute('aria-pressed',String(n===i)));
+      panels.forEach((el,n)=>el.hidden=n!==i);
+    }
+    buttons.forEach((button,i)=>button.addEventListener('click',()=>show(i)));
+    root.querySelector('[data-advance]')?.addEventListener('click',()=>show((current+1)%buttons.length));
+  });

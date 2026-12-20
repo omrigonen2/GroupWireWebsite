@@ -1,0 +1,45 @@
+---
+const steps = [
+  ['Draft', 'Ready for review', 'Weekend Walks', 'Maya added the route and meeting time.', '2 groups selected'],
+  ['Review', 'Approved', 'Review complete', 'Jon checked the copy and both groups.', 'Approved by Jon'],
+  ['Schedule', 'Scheduled', 'Friday, 09:00', 'Hold for review if delayed by more than 15 minutes.', 'London time'],
+  ['Results', 'Needs review', '2 destinations', 'Trail Club · Submitted', 'Day Hikers · Verify'],
+];
+---
+<div class="tour-wrap" id="tour" data-tour>
+  <div class="tour">
+    <div class="tour-top"><img width="25" height="25" src="/groupwire-icon.svg" alt=""/> Trail Club <span> / </span> Weekend Walks <small>Example</small></div>
+    <div class="tour-tabs" role="group" aria-label="Explore the publishing steps">
+      {steps.map(([label], i)=><button type="button" aria-pressed={i===2?'true':'false'} data-step={i}>{label}</button>)}
+    </div>
+    <div class="tour-stage">
+      <article class="postcard">
+        <svg viewBox="0 0 500 202" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ffb786"/><stop offset="1" stop-color="#ffe9b6"/></linearGradient>
+            <path id="pine" d="M0 0l-10 22 5-1-10 18 9-2-13 21 17-2v12h4V56l17 2L6 37l9 2L5 21l5 1z"/>
+          </defs>
+          <path fill="url(#sky)" d="M0 0h500v202H0z"/>
+          <circle cx="318" cy="74" r="46" fill="#fff4cf"/>
+          <path d="M340 44q6-4 10 3 3-6 9-5m-91 5q5-3 9 2 3-6 9-5m80-14q4-2 7 2 3-6 8-4" fill="none" stroke="#723c24" stroke-width="2"/>
+          <path fill="#ea8962" d="M0 92 78 54l32 20 45-30 31 18 23-3 50 31 38-15 25 12 50-16 35-33 32 23 61-29v170H0"/>
+          <path fill="#a6bd74" d="M0 80q75-30 170 27t330-31v126H0"/>
+          <path fill="#529981" d="M0 71q90 12 165 57t191-4 144-66v144H0"/>
+          <path fill="#17695e" d="M0 117q70-10 184 29t316-34v90H0"/>
+          <path fill="#ffc981" d="M292 124q-33 3-7 12t-14 16q-80 12-92 50h50q-8-25 57-44t5-24q-24-6 1-10"/>
+          <g fill="#103f3b"><path d="M0 129q136 20 159 73H0m500-94q-162 34-210 94h210"/>
+          {[[22,20,2.2],[65,68,1.6],[102,116,1],[134,140,.85],[465,15,2.5],[410,66,1.65],[376,110,1.2],[344,140,.7]].map(([x,y,s])=><use href="#pine" transform={`translate(${x},${y}) scale(${s})`}/>)}</g>
+        </svg>
+        <h3>Sunday trail walk</h3>
+        <p>Meet at the north gate at 8:30. Bring water and a light jacket. See you on the trail!</p>
+      </article>
+      <div class="tour-info" aria-live="polite" aria-atomic="true">
+        {steps.map(([,status,title,detail,meta],i)=><div data-pane={i} hidden={i!==2}>
+          <span class="tour-status">{status}</span>
+          <strong>{title}</strong><p>{detail}</p><small>{meta}</small>
+        </div>)}
+      </div>
+    </div>
+    <div class="tour-controls"><span>Try the workflow</span><button type="button" data-advance>Next step <span aria-hidden="true">→</span></button></div>
+  </div>
+</div>

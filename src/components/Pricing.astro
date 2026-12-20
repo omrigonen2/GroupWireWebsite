@@ -2,6 +2,7 @@
 import website from '../../data/website.json';
 ---
 <section class="pricing-shell" data-pricing-root>
+  <p class="pricing-disclosure">Every plan uses a QR-linked WhatsApp Web session. Keep your linked device active and record permission before sending. Sessions can disconnect or face restrictions. <a href="/features/whatsapp-publishing">Review connection limits</a></p>
   <div class="billing-toggle" aria-label="Billing frequency">
     <button type="button" data-billing="monthly" aria-pressed="true">Monthly</button>
     <button type="button" data-billing="annual" aria-pressed="false">Annual</button>
@@ -9,7 +10,7 @@ import website from '../../data/website.json';
   <div class="pricing-grid" data-pricing-grid>
     {website.plans.map((plan) => (
       <article class:list={['price-card', plan.slug === 'pro' && 'featured']} data-plan={plan.slug} data-trial-days={plan.trialDays}>
-        {plan.slug === 'pro' && <div class="popular-label">Most popular</div>}
+        {plan.slug === 'pro' && <div class="popular-label">For teams</div>}
         <div class="plan-heading">
           <span class="plan-icon" aria-hidden="true">{plan.slug === 'starter' ? '◇' : plan.slug === 'pro' ? '✦' : '◆'}</span>
           <div><h2 data-plan-name>{plan.name}</h2><p data-plan-description>{plan.description}</p></div>
@@ -27,11 +28,11 @@ import website from '../../data/website.json';
         </ul>
         <div class="quota-row">
           <span><b data-quota="users">{plan.quotas.users}</b> users</span>
-          <span><b data-quota="channels">{plan.quotas.channels}</b> channels</span>
+          <span><b data-quota="channels">{plan.quotas.channels}</b> {plan.quotas.channels === 1 ? "channel" : "channels"}</span>
           <span><b data-quota="postsPerMonth">{plan.quotas.postsPerMonth}</b> posts/mo</span>
         </div>
       </article>
     ))}
   </div>
-  <p class="pricing-source">Prices exclude tax where applicable. Plan details update from GroupWire’s public website API when available.</p>
+  <p class="pricing-source">Prices exclude tax where applicable. Check your selected billing period and plan limits before signing up.</p>
 </section>

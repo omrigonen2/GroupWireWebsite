@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "productVersion": "1.0.0",
+  "productVersion": "1.1.0",
   "generatedAt": "2026-12-20T00:00:00.000Z",
   "appUrl": "https://bo.groupwire.cloud",
   "features": [
     {
       "slug": "multi-channel-publishing",
       "href": "/features/whatsapp-publishing",
-      "title": "Publish to every community from one workspace",
-      "description": "Manage multiple WhatsApp channels, groups, and destination lists without switching tools."
+      "title": "Choose the right groups",
+      "description": "Select groups to import, record publishing permission and organize destinations into reusable lists."
     },
     {
       "slug": "ai-content-assistance",
@@ -20,7 +20,7 @@
       "slug": "scheduling",
       "href": "/features/scheduling",
       "title": "Plan and schedule ahead",
-      "description": "Review a calendar of daily, weekly, or monthly posts and track each delivery."
+      "description": "Schedule a series in your channel time zone and set a deadline for late posts."
     },
     {
       "slug": "media-publishing",
@@ -37,7 +37,7 @@
     {
       "slug": "team-workflows",
       "href": "/features/team-workspaces",
-      "title": "Work together safely",
+      "title": "Bring reviewers in early",
       "description": "Use workspace and channel roles, configurable multi-step approval flows, and a personal inbox to review content before publishing."
     },
     {
@@ -69,6 +69,7 @@
     {
       "slug": "starter",
       "benefits": [
+        "Connection health and manual pause",
         "Campaigns and recurring posts",
         "Channel media library",
         "AI-assisted drafts"
@@ -125,6 +126,7 @@
     {
       "slug": "pro",
       "benefits": [
+        "Connection health and manual pause",
         "Campaigns and recurring posts",
         "Channel media library",
         "AI-assisted drafts",
@@ -185,6 +187,7 @@
     {
       "slug": "business",
       "benefits": [
+        "Connection health and manual pause",
         "Campaigns and recurring posts",
         "Channel media library",
         "AI-assisted drafts",

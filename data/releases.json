@@ -1,8 +1,24 @@
 {
   "schemaVersion": 1,
   "product": "GroupWire",
-  "currentVersion": "1.0.0",
+  "currentVersion": "1.1.0",
   "releases": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-20",
+      "changes": {
+        "en": [
+          "Pause and resume a linked WhatsApp Web session. See recent connection events, scheduled retries and deliveries that need review.",
+          "Choose groups to import and record publishing permission for each destination. Check the sending account again before publishing.",
+          "Set a maximum delay for scheduled posts and review uncertain album deliveries by message part."
+        ],
+        "he": [
+          "ניתן להשהות ולחדש חיבור לוואטסאפ ווב ולצפות באירועי החיבור, בניסיון הבא ובשליחות הממתינות לבירור.",
+          "אפשר לבחור אילו קבוצות לייבא ולתעד הרשאה לכל יעד. המערכת בודקת שוב את זהות החשבון לפני הפרסום.",
+          "אפשר להגביל את האיחור בפרסום מתוזמן ולבדוק את מצב החלקים באלבום ששליחתו אינה ודאית."
+        ]
+      }
+    },
     {
       "version": "1.0.0",
       "date": "2026-12-20",

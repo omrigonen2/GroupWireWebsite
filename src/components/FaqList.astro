@@ -11,6 +11,9 @@ const groups: FaqGroup[] = [
   ]],
   ['WhatsApp publishing', [
     ['How does GroupWire connect to WhatsApp?', 'Each channel links a WhatsApp Web session by scanning a QR code. GroupWire does not claim an official WhatsApp partnership.'],
+    ['What if the connection drops?', 'Temporary connection errors can trigger a limited number of retries. A conflicting session stops the connection. Check linked devices before you resume. A manual pause stays in effect until you reconnect.'],
+    ['What does submitted mean?', 'GroupWire recorded a send. Server acknowledgments and delivery reports are shown separately when available. They cannot tell you whether every member received or read a message.'],
+    ['Can WhatsApp restrict my account?', 'Yes. This is an independent WhatsApp Web integration. No service can guarantee uninterrupted access or protection from restrictions. Publish only with permission and follow WhatsApp rules.'],
     ['Can each channel have its own WhatsApp account?', 'Yes. Each channel is an isolated publishing unit with its own WhatsApp Web connection.'],
     ['Can I save groups and channels?', 'Yes. Save WhatsApp destinations and organize recurring audiences into named destination lists.'],
     ['Can I schedule and retry posts?', 'Yes. Schedule content in the channel timezone and retry failed or partially failed publishing attempts.'],
@@ -33,7 +36,7 @@ const groups: FaqGroup[] = [
     ['Which plan includes API and webhooks?', 'API keys and outbound webhooks are Business features.'],
   ]],
 ];
-const visibleGroups: FaqGroup[] = compact ? [['Questions before you start', [groups[0][1][0], groups[1][1][0], groups[2][1][1], groups[4][1][0]]]] : groups;
+const visibleGroups: FaqGroup[] = compact ? [['Questions before you start', [groups[0][1][0], groups[1][1][0], groups[1][1][1], groups[1][1][2], groups[1][1][3], groups[2][1][1], groups[4][1][0]]]] : groups;
 ---
 <div class="faq-groups">
   {visibleGroups.map(([title, questions]) => (
