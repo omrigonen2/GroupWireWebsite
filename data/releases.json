@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "product": "GroupWire",
-  "currentVersion": "1.1.0",
+  "currentVersion": "1.1.1",
   "releases": [
+    {
+      "version": "1.1.1",
+      "date": "2026-12-20",
+      "changes": {
+        "en": [
+          "Workspace owners and team members can accept a personal email invitation and use an existing account or choose their own password.",
+          "Team managers can follow invitation delivery, resend or cancel invitations and copy a secure link."
+        ],
+        "he": [
+          "בעלי סביבות עבודה וחברי צוות יכולים לקבל הזמנה אישית במייל ולהצטרף עם חשבון קיים או לבחור סיסמה בעצמם.",
+          "מנהלי צוותים יכולים לעקוב אחר מסירת הזמנות, לשלוח אותן שוב, לבטל אותן ולהעתיק קישור מאובטח."
+        ]
+      }
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-20",
