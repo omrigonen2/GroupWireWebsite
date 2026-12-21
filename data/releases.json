@@ -1,8 +1,24 @@
 {
   "schemaVersion": 1,
   "product": "GroupWire",
-  "currentVersion": "1.5.6",
+  "currentVersion": "1.5.7",
   "releases": [
+    {
+      "version": "1.5.7",
+      "date": "2026-12-22",
+      "changes": {
+        "en": [
+          "A redesigned delivery history and monthly content calendar, with an agenda view on smaller screens.",
+          "Configure an optional automatic reply to private WhatsApp messages for each channel, with a once-per-day limit per sender.",
+          "Upload and manage channel media, add names and descriptions, mark favorites, and choose favorites directly when editing a post."
+        ],
+        "he": [
+          "עיצוב מחדש של היסטוריית השליחות ולוח התוכן החודשי, כולל תצוגת רשימה במסכים קטנים.",
+          "הגדרת מענה אוטומטי אופציונלי להודעות WhatsApp פרטיות בכל ערוץ, עם הגבלה לפעם ביום לכל שולח.",
+          "העלאה וניהול של ספריית המדיה, הוספת שם ותיאור, סימון מועדפים ובחירתם ישירות בעריכת פוסט."
+        ]
+      }
+    },
     {
       "version": "1.5.6",
       "date": "2026-12-21",

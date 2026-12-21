@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "productVersion": "1.5.6",
-  "generatedAt": "2026-12-21T00:00:00.000Z",
+  "productVersion": "1.5.7",
+  "generatedAt": "2026-12-22T00:00:00.000Z",
   "appUrl": "https://bo.groupwire.cloud",
   "features": [
     {
@@ -20,13 +20,13 @@
       "slug": "scheduling",
       "href": "/features/scheduling",
       "title": "Plan and schedule ahead",
-      "description": "Schedule a series in your channel time zone and set a deadline for late posts."
+      "description": "Plan content in a monthly calendar, schedule a series in your channel time zone, and set a deadline for late posts."
     },
     {
       "slug": "media-publishing",
       "href": "/features/whatsapp-publishing",
       "title": "Publish rich media",
-      "description": "Reuse channel media and send ordered image and video albums with optional branded watermarks."
+      "description": "Upload, name and favorite reusable channel media, then send image and video albums with optional branded watermarks."
     },
     {
       "slug": "templates",
