@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "productVersion": "1.4.0",
-  "generatedAt": "2026-12-20T00:00:00.000Z",
+  "productVersion": "1.5.0",
+  "generatedAt": "2026-12-21T00:00:00.000Z",
   "appUrl": "https://bo.groupwire.cloud",
   "features": [
     {
       "slug": "multi-channel-publishing",
       "href": "/features/whatsapp-publishing",
       "title": "Choose the right groups",
-      "description": "Select groups to import, record publishing permission and organize destinations into reusable lists."
+      "description": "Choose WhatsApp groups and add them directly to a reusable destination list in one step."
     },
     {
       "slug": "ai-content-assistance",
