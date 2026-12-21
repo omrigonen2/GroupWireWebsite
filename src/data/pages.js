@@ -108,7 +108,7 @@ export const pages = [
   ]),
   feature('whatsapp-publishing', 'Publish to WhatsApp groups and channels with a real workflow', 'Move beyond manual copy-paste publishing. Save destinations, organize lists, preview content, publish now, schedule for later, retry failures, and keep a clear record.', [
     { title: 'A connection per channel', body: 'Each channel links a WhatsApp Web session through a QR code. Check recent connection events and the next retry time. Pause without unlinking the device. If another session takes over, check linked devices before resuming.' },
-    { title: 'Saved destinations and lists', items: ['Import only the groups you select', 'Record permission and stop future sends when permission changes', 'Create reusable named audience lists', 'Choose destinations without rebuilding recipients'] },
+    { title: 'Saved destinations and lists', items: ['Import only the groups you select', 'Import and add groups directly while editing a list', 'Create reusable named audience lists', 'Choose destinations without rebuilding recipients'] },
     { title: 'Preview before publishing', items: ['Final text and placeholders', 'Selected destinations', 'Images or videos', 'Channel branding'] },
     { title: 'Publish, schedule, retry', body: 'Review the sending account, content and destinations together. If the account changes, review the post again. Check uncertain sends in WhatsApp before retrying.' },
   ]),
