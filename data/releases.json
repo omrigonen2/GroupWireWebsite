@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
   "product": "GroupWire",
-  "currentVersion": "1.5.5",
+  "currentVersion": "1.5.6",
   "releases": [
+    {
+      "version": "1.5.6",
+      "date": "2026-12-21",
+      "changes": {
+        "en": [
+          "Redesigned campaign lists, campaign details and creation forms for desktop and mobile, in English and Hebrew."
+        ],
+        "he": [
+          "עיצוב מחודש של רשימות הקמפיינים, מסכי הקמפיין וטופסי היצירה במחשב ובנייד, בעברית ובאנגלית."
+        ]
+      }
+    },
     {
       "version": "1.5.5",
       "date": "2026-12-21",
