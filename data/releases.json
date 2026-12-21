@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "product": "GroupWire",
-  "currentVersion": "1.5.4",
+  "currentVersion": "1.5.5",
   "releases": [
+    {
+      "version": "1.5.5",
+      "date": "2026-12-21",
+      "changes": {
+        "en": [
+          "Manage campaigns, delivery history and the channel media library in separate screens, with branding in channel settings.",
+          "Assign an optional campaign and configure recurring publication dates directly in the post editor."
+        ],
+        "he": [
+          "ניהול קמפיינים, היסטוריית שליחות וספריית המדיה במסכים נפרדים, עם מיתוג בהגדרות הערוץ.",
+          "שיוך הודעה לקמפיין לפי בחירה והגדרת מועדי פרסום חוזר ישירות בעורך ההודעה."
+        ]
+      }
+    },
     {
       "version": "1.5.4",
       "date": "2026-12-21",
