@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "product": "GroupWire",
-  "currentVersion": "1.5.2",
+  "currentVersion": "1.5.3",
   "releases": [
+    {
+      "version": "1.5.3",
+      "date": "2026-12-21",
+      "changes": {
+        "en": [
+          "Media uploads show image thumbnails immediately and continue without a watermark if you skip watermarking.",
+          "Unsent editor text is saved automatically and can be previewed directly without sending it to the agent."
+        ],
+        "he": [
+          "תצוגת תמונה ממוזערת מופיעה מיד בבחירת קובץ, ואפשר להמשיך בהעלאה ללא סימן מים.",
+          "הטקסט בעורך נשמר אוטומטית ואפשר להמשיך לתצוגה מקדימה בלי לשלוח אותו לסוכן."
+        ]
+      }
+    },
     {
       "version": "1.5.2",
       "date": "2026-12-21",
