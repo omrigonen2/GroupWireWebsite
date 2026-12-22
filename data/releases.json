@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
   "product": "GroupWire",
-  "currentVersion": "1.5.7",
+  "currentVersion": "1.5.8",
   "releases": [
+    {
+      "version": "1.5.8",
+      "date": "2026-12-22",
+      "changes": {
+        "en": [
+          "Clearer WhatsApp connection status and private auto-reply settings, including that the daily sender limit does not affect publishing."
+        ],
+        "he": [
+          "הבהרת סטטוס החיבור והגדרות המענה האוטומטי בוואטסאפ, כולל ההבהרה שההגבלה היומית לשולח אינה משפיעה על הפרסום."
+        ]
+      }
+    },
     {
       "version": "1.5.7",
       "date": "2026-12-22",
