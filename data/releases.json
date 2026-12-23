@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
   "product": "GroupWire",
-  "currentVersion": "1.5.10",
+  "currentVersion": "1.5.11",
   "releases": [
+    {
+      "version": "1.5.11",
+      "date": "2026-12-23",
+      "changes": {
+        "en": [
+          "Fixed a permission error when returning from Facebook to select a Page for your channel."
+        ],
+        "he": [
+          "תוקנה שגיאת הרשאה בחזרה מפייסבוק לבחירת העמוד שיחובר לערוץ."
+        ]
+      }
+    },
     {
       "version": "1.5.10",
       "date": "2026-12-22",
